@@ -35,7 +35,7 @@ const MIN_BARS = 20;
 // order action — buildEntry still does BUY-for-long / SELL-for-short. That
 // keeps `signalSide === position.side`, which is what the reverse-on-opposite-
 // cross test compares.
-const INVERT_SIGNALS = true;
+const INVERT_SIGNALS = false;
 
 // Fixed stop loss as a fraction of the MARGIN/EQUITY committed to the trade
 // (0.30 = cut the loss at 30%). Because Delta fills by contracts, the margin
